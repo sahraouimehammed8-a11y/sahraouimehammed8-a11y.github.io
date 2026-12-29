@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.sahraouimehammed8.mizaniatdar",
+        "sha256_cert_fingerprints": ["76:16:F9:43:48:C0:8B:2C:F9:50:68:D7:3F:1E:A5:66:11:4A:D9:9C:1E:00:8B:CF:8F:BE:93:48:12:5B:FA:E6"]
+      }
+    }]
